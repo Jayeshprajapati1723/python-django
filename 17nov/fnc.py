@@ -2,12 +2,12 @@
 '''
 one : no return type no arguemtn 
 def functionname() :
-                #    write logic 
+ #    write logic 
 functionname()
 
 
 two : 
-
+python-django/1dec python-django/30nov/css python-django/30nov/js
 
 '''
 # type 1 no return no args 
