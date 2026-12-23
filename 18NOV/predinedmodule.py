@@ -8,7 +8,7 @@ print(keyword.kwlist)
 
 '''
    November 2026
-Mo Tu We Th Fr Sa Su
+Mo Tu We Th Fr Sa Su 
                    1
  2  3  4  5  6  7  8
  9 10 11 12 13 14 15
@@ -62,3 +62,4 @@ print(math.ceil(3.2),"ceiling")
 print(math.lcm(4,8),"lcm")
 
 print(math.gcd(4,8),"hcf")
+`
